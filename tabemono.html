@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name ="robots" content="noindex">
+<title>私の一週間の食事
+</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&family=Kiwi+Maru&display=swap" rel="stylesheet">
+
+<style>
+body { font-family: "Kiwi Maru", serif;
+color: #544C40;
+  font-weight: 400;
+  font-style: normal;
+    background-image: url("images/ryouri.png")}
+    
+
+h1 {text-align: center;
+color: #34251f;
+font-size: 2em;
+font-weight: 700;
+margin-bottom: 30px;}
+
+.iti::before{content: "1日目";
+font-size: 1.5em;
+position:absolute;
+top: -15px;
+left: -15px;
+background: #544C40;
+color:#ebe9ea;
+border-radius: 10%;
+padding: 9px 12px;
+box-shadow: 2px 5px 5px rgba(0, 0, 0, 0.3);}
+
+.ni::before{content: "2日目";
+font-size: 1.5em;
+position:absolute;
+top: -15px;
+left: -15px;
+background: #544C40;
+color:#ebe9ea;
+border-radius: 10%;
+padding: 9px 12px;
+box-shadow: 2px 5px 5px rgba(0,0,0,0.3);}
+
+.san::before{content: "3日目";
+font-size: 1.5em;
+position:absolute;
+top: -15px;
+left: -15px;
+background: #544C40;
+color:#ebe9ea;
+border-radius: 10%;
+padding: 9px 12px;
+box-shadow: 2px 5px 5px rgba(0,0,0,0.3);}
+
+.yon::before{content: "4日目";
+font-size: 1.5em;
+position:absolute;
+top: -15px;
+left: -15px;
+background: #544C40;
+color:#ebe9ea;
+border-radius: 10%;
+padding: 9px 12px;
+box-shadow: 2px 5px 5px rgba(0,0,0,0.3);}
+
+.go::before{content: "5日目";
+font-size: 1.5em;
+position:absolute;
+top: -15px;
+left: -15px;
+background: #544C40;
+color:#ebe9ea;
+border-radius: 10%;
+padding: 9px 12px;
+box-shadow: 2px 5px 5px rgba(0,0,0,0.3);}
+
+.roku::before{content: "6日目";
+font-size: 1.5em;
+position:absolute;
+top: -15px;
+left: -15px;
+background: #544C40;
+color:#ebe9ea;
+border-radius: 10%;
+padding: 9px 12px;
+box-shadow: 2px 5px 5px rgba(0,0,0,0.3);}
+
+.nana::before{content: "7日目";
+font-size: 1.5em;
+position:absolute;
+top: -15px;
+left: -15px;
+background: #544C40;
+color: #ebebeb;;
+border-radius: 10%;
+padding: 9px 12px;
+box-shadow: 2px 5px 5px rgba(0,0,0,0.3);}
+
+
+.day {background: #EFE8E4;
+border: 5px outset#EFE8E4;
+border-radius: 10px;
+padding: 20px;
+margin: 20px auto;
+max-width: 660px;
+box-shadow: 10px 10px 18px rgba(0,0,0,0.08);
+opacity: 0;
+transform: translateY(30px);
+transition: all 0.8s ease-in-out;}
+
+
+.day.show {opacity: 1;
+transform: translateY(0);}
+
+.day p {line-height: 2;
+font-size: 1em;}
+
+.day img {max-width: 100%;
+border-radius: 10px;
+transition: transform 0.3s ease;}
+
+.day img:hover {transform: scale(1.05);}
+
+@keyframes  fadein{to{opacity:1;
+transform:translateY(0);}}
+
+footer {text-align: center;
+font-size:15px;
+color: #777;
+margin-top: 40px;}
+
+@media (min-width: 600px){h1{font-size:4rem;}
+main{display: flex;}}
+
+</style>
+</head>
+<body>
+
+<h1> 🍴 My 7 days of Meals 🍴<br>   ~yummy days~ </h1>
+
+<div class="day">
+    <div class="iti"></div>
+   <p>健康的な朝ご飯に、暑かったのでかき氷も！<br>うどんは景色が良くていつもよりも美味しく感じた！</p>
+ <img src="images/onigiri.jpg" alt="おにぎり" , width="193" , height="193">
+ <img src="images/setoudon.jpg" alt="うどん" , width="193" , height="300">
+ <img src="images/kakigori.jpg" alt="かき氷"  , width="193" , height="193">       
+</div>
+
+<div class="day">
+    <div class="ni"></div>
+<p>ジブリパークで、前から食べたかったパンのセットとジュースを食べてとっても幸せ！<br>トマトのイタリアン風味のうどんも絶品でした。</p>
+<img src="images/tomaudon.jpg" alt="トマトうどん"  , width="193" , height="193">
+<img src="images/ziburipann.jpg" alt="パン", width="193" , height="300">
+<img src="images/zyuusu.jpg" alt="ジュース", width="193" , height="300">
+</div>
+
+<div class="day">
+    <div class="san"></div>
+<p>麺類だらけの一日で小麦生活！</p>
+<img src="images/ra-menn.jpg" alt="ラーメン"  , width="193" , height="193">
+<img src="images/napori.jpg" alt="ナポリタン"  , width="193" , height="193">
+</div>
+
+<div class="day">
+    <div class="yon"></div>
+<p>大好きなクレープと沖縄そば、モズクと好きなものだらけで大満足の１日！</p>
+<img src="images/mozuku.jpg" alt="モズクと沖縄そば"  , width="193" , height="193">
+<img src="images/kure-pu.jpg" alt="クレープ", width="193" , height="193">
+</div>
+
+<div class="day">
+    <div class="go"></div>
+<p>お家でクレープ祭りを開催して、たくさん食べました！</p>
+<img src="images/asagohann.jpg" alt="朝ご飯"  , width="193" , height="193">
+<img src="images/tezukurikure-pu.jpg" alt="クレープパーティ", width="300" , height="197">
+</div>
+
+<div class="day">
+    <div class="roku"></div>
+<p>お芋とイチゴのサンドとカニのパスタとってもおいしかったから、また食べにいきたいな～</p>
+<img src="images/sanndo.jpg" alt="サンド"  , width="300" , height="193">
+<img src="images/pasuta.jpg" alt="パスタ", width="193" , height="193">
+</div>
+
+<div class="day">
+    <div class="nana"></div>
+<p>ピザとカービィカフェに行って癒されながら食事をたのしめた！</p>
+<img src="images/ka-bi.jpg" alt="カービィカフェ", width="350" , height="160">
+<img src="images/ka-bide.jpg" alt="デザート", width="193" , height="193">
+<br><img src="images/hannba-gu.jpg" alt="ピザ"  , width="260" , height="193"></div>
+
+
+
+<footer>♡ 毎日のごはんが幸せ ♡</footer>
+
+<script>
+window.addEventListener('scroll', () => {
+document.querySelectorAll(".day").forEach(day => {
+day.classList.add('show');
+});
+});
+</script>
+
+</body>
+</html>
